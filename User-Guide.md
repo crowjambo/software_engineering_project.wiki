@@ -1,5 +1,5 @@
 # How the app works
-
+The app is made with the purpose of user anonymity. The user has control over the existence of their data with one button that allows them to permanently wipe all history from local and external storage. All messages that are shared between users are encrypted.
 
 # Creating a new account
 To create a new account, enter a username in the text field and press "Create New Identity" button.
