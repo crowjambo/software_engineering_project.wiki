@@ -9,7 +9,11 @@ To create a new account, enter a username in the text field and press "Create Ne
 
 
 # Adding friends/Contacts
-To add a new contact:
+The QR code of your account can be accessed by pressing the button at the top right of the inbox screen
+
+![QRcode](https://cdn.discordapp.com/attachments/789444203485593663/789452456425685022/unknown.png)
+
+**To add a new contact:**
 1. In the home screen of the app, press on the menu button on the top left or swipe from left side of the screen to the right to open the drawer menu.
 2. Press "Add Contact" button.
 
