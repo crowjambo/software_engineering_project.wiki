@@ -14,7 +14,7 @@ The QR code of your account can be accessed by pressing the button at the top ri
 ![QRcode](https://cdn.discordapp.com/attachments/789444203485593663/789452456425685022/unknown.png)
 
 **To add a new contact:**
-1. In the home screen of the app, press on the menu button on the top left or swipe from left side of the screen to the right to open the drawer menu.
+1. In the inbox screen of the app, press on the menu button on the top left or swipe from left side of the screen to the right to open the drawer menu.
 2. Press "Add Contact" button.
 
 ![drawer_menu](https://cdn.discordapp.com/attachments/789444203485593663/789446444686901278/unknown.png)
