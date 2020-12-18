@@ -2,14 +2,25 @@
 
 
 # Creating a new account
+To create a new account, enter a username in the text field and press "Create New Identity" button.
+
+![register_screen](https://cdn.discordapp.com/attachments/789444203485593663/789444215900864512/unknown.png)
 
 
 # Adding friends/Contacts
+To add a new contact:
+1. In the home screen of the app, press on the menu button on the top left or swipe from left side of the screen to the right to open the drawer menu.
+2. Press "Add Contact" button.
+
+![drawer_menu](https://cdn.discordapp.com/attachments/789444203485593663/789446444686901278/unknown.png)
+
+3. Phone's camera should open up. When asked to allow app to take pictures and record video, press "Allow"
+4. Scan the QR code of the user who you want to add as a contact.
 
 
 # Sending messages
-
+When you have someone in contacts, press on the contact to be navigated to the chat screen where you can send the messages.
 
 # Wiping history
-
+To delete everything, press open the navigation drawer and press "Delete Your Account" button.
 
