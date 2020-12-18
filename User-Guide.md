@@ -22,5 +22,5 @@ To add a new contact:
 When you have someone in contacts, press on the contact to be navigated to the chat screen where you can send the messages.
 
 # Wiping history
-To delete everything, press open the navigation drawer and press "Delete Your Account" button.
+To delete everything, open the navigation drawer and press "Delete Your Account" button.
 
