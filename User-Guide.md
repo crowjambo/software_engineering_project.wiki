@@ -24,7 +24,11 @@ The QR code of your account can be accessed by pressing the button at the top ri
 
 
 # Sending messages
-When you have someone in contacts, press on the contact to be navigated to the chat screen where you can send the messages.
+
+1. When you have someone in contacts, open navigation and press on the "Contacts" button.
+2. Press on the contact to be navigated to the chat screen where you can send the messages.
+3. Press on the text field and type the message.
+4. Hit send.
 
 # Wiping history
 To delete everything, open the navigation drawer and press "Delete Your Account" button.
